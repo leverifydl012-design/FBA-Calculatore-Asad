@@ -1,0 +1,185 @@
+/* Main Card Styling */
+.fba-card {
+  margin: 2rem auto;
+  max-width: 400px;
+  background: #fff;
+  box-shadow: 0 4px 32px rgba(34, 71, 115, 0.10), 0 1.5px 4px rgba(30,34,90,0.08);
+  border-radius: 1.5rem;
+  padding: 2rem;
+  font-family: 'Montserrat', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+@media (max-width: 600px) {
+  .fba-card {
+    max-width: 98vw;
+    padding: 1rem;
+  }
+  .fba-form h3 {
+    font-size: 1.1rem;
+  }
+}
+
+.fba-card h2 {
+  margin-bottom: 1rem;
+  color: #2368ac;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  font-size: 1.43rem;
+  text-align: center;
+}
+
+.fba-section {
+  margin-bottom: 1.5rem;
+  background: #f8fafb;
+  border-radius: 0.75rem;
+  padding: 1rem;
+}
+
+.fba-section h3 {
+  margin-bottom: 0.35rem;
+  color: #444e62;
+  font-size: 1.07rem;
+  font-weight: 500;
+}
+
+.input-row {
+  margin-bottom: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.input-row label {
+  font-weight: 500;
+  margin-bottom: 2px;
+  display: flex;
+  align-items: center;
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  background: #eaf5ff;
+  border-radius: 0.4rem;
+  padding: 0.2rem 0.6rem;
+}
+
+.input-prefix {
+  color: #7fa7cc;
+  font-weight: 600;
+  font-size: 1rem;
+  margin-right: -2px;
+}
+
+.input-row input[type="text"] {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 1.06rem;
+  color: #293246;
+  width: 100%;
+  padding: 0.3rem 0.1rem;
+}
+
+.input-row input[type="text"]:focus {
+  background: #d4eaff;
+}
+
+.reset-btn {
+  width: 100%;
+  margin-top: 0.6rem;
+  padding: 0.7rem;
+  border-radius: 0.6rem;
+  background: linear-gradient(90deg,#2368ac,#73cdfa);
+  color: white;
+  border: none;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(89,146,255,0.06);
+  transition: 0.18s background;
+}
+.reset-btn:hover { background: linear-gradient(90deg, #18579c, #9fefff); }
+
+.error-msg {
+  color: #de4c49;
+  font-size: 0.91rem;
+  margin-top: 2px;
+  min-height: 1em;
+}
+
+.tooltip {
+  margin-left: 6px;
+  position: relative;
+  cursor: pointer;
+}
+.info-icon {
+  font-style: normal;
+  color: #6685bb;
+  font-size: 1rem;
+  border-radius: 999px;
+  padding: 1px 3.5px 0px 3.5px;
+  border: 1px solid #bad3f7;
+  background: #f4f8ff;
+  margin-left: 1px;
+  transition: background 0.18s,border 0.15s;
+}
+.info-icon:hover, .tooltip:focus-within .info-icon {
+  background: #e1edfe;
+  border-color: #66adff;
+}
+
+.tooltip-text {
+  visibility: hidden;
+  background-color: #292e3a;
+  color: #fff;
+  text-align: left;
+  border-radius: 8px;
+  padding: 8px 11px;
+  position: absolute;
+  z-index: 33;
+  bottom: 130%;
+  left: 30%;
+  opacity: 0;
+  width: 220px;
+  font-size: 0.95em;
+
+  transition: opacity 0.17s;
+  pointer-events: none;
+}
+.tooltip:hover .tooltip-text,
+.tooltip:focus-within .tooltip-text {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: all;
+}
+
+.label-output {
+  display:flex;
+  justify-content:space-between;
+  font-weight: 500;
+  padding: 6px 0;   
+  font-size: 1.07em;
+}
+
+.margin-row.positive span:last-child {
+  color: darkgreen;
+  font-weight: bold;
+}
+.margin-row.negative span:last-child {
+  color: #c53a3a;
+  font-weight: bold;
+}
+
+@media (max-width:400px) {
+  .fba-card {
+    padding: 0.4rem;
+    border-radius: 0.7rem;
+  }
+  .label-output, .results-row { font-size: 1em; }
+  .tooltip-text { left: 20%; width: 160px; }
+}
+
